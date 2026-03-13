@@ -1,0 +1,122 @@
+.pageWrapper {
+  background: var(--color-off-white);
+  min-height: 100vh;
+}
+
+.header {
+  background: var(--color-white);
+  padding-bottom: var(--space-3xl);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.stars {
+  display: flex;
+  gap: 0.2rem;
+  justify-content: center;
+}
+
+.scoreBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.25rem;
+  background: var(--color-navy);
+  color: white;
+  padding: 1.25rem 2rem;
+  border-radius: var(--radius-xl);
+  margin-top: 1.5rem;
+}
+
+.scoreNumber {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.scoreBadge .stars {
+  justify-content: flex-start;
+  margin-bottom: 0.25rem;
+}
+
+.scoreBadge p {
+  font-size: var(--font-size-sm);
+  color: rgba(255,255,255,0.7);
+  margin-top: 0.25rem;
+}
+
+.reviewsSection {
+  background: var(--color-off-white);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.name {
+  display: block;
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.country {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.stars {
+  margin-left: auto;
+}
+
+.text {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stars {
+    margin-left: 0;
+  }
+}

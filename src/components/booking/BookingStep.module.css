@@ -1,0 +1,322 @@
+.step {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.stepTitle {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-navy);
+  margin-bottom: 0.5rem;
+}
+
+.stepDesc {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.dateGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.dateSummary {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  background: rgba(30, 111, 165, 0.06);
+  border: 1px solid rgba(30, 111, 165, 0.15);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: var(--font-size-sm);
+  color: var(--color-ocean);
+}
+
+/* Guest step */
+.guestControl {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.guestBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: var(--color-text);
+  background: white;
+  flex-shrink: 0;
+}
+
+.guestBtn:hover:not(:disabled) {
+  border-color: var(--color-ocean);
+  color: var(--color-ocean);
+}
+
+.guestBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.guestNumber {
+  font-size: var(--font-size-4xl);
+  font-weight: 800;
+  color: var(--color-navy);
+  min-width: 50px;
+  text-align: center;
+}
+
+.guestLabel {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+/* Meal toggle */
+.mealToggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  background: var(--color-off-white);
+  border-radius: var(--radius-lg);
+  margin-bottom: 1.5rem;
+  border: 1.5px solid var(--color-border);
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.mealToggle:hover {
+  border-color: var(--color-ocean);
+}
+
+.mealToggleActive {
+  border-color: var(--color-ocean);
+  background: rgba(30, 111, 165, 0.04);
+}
+
+.mealToggleLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.mealToggleLeft strong {
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+
+.mealToggleLeft small {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+/* Pricing */
+.pricingCard {
+  background: var(--color-off-white);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.pricingRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.625rem 0;
+  font-size: var(--font-size-sm);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.pricingRow:last-child {
+  border-bottom: none;
+}
+
+.pricingRowLabel {
+  color: var(--color-text-secondary);
+}
+
+.pricingRowValue {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.pricingTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: var(--color-navy);
+  border-radius: var(--radius-lg);
+  margin-bottom: 0.75rem;
+}
+
+.pricingTotalLabel {
+  color: rgba(255,255,255,0.85);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+}
+
+.pricingTotalValue {
+  color: white;
+  font-size: var(--font-size-2xl);
+  font-weight: 800;
+}
+
+.depositNote {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Payment methods */
+.paymentMethods {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.paymentMethod {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all 0.2s;
+  background: white;
+}
+
+.paymentMethod:hover {
+  border-color: var(--color-ocean);
+}
+
+.paymentMethodActive {
+  border-color: var(--color-ocean);
+  background: rgba(30, 111, 165, 0.04);
+}
+
+.paymentMethodIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: var(--color-off-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.paymentMethodInfo {
+  flex: 1;
+}
+
+.paymentMethodInfo strong {
+  display: block;
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  margin-bottom: 0.125rem;
+}
+
+.paymentMethodInfo small {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.radio {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+.radioActive {
+  border-color: var(--color-ocean);
+  background: var(--color-ocean);
+  box-shadow: inset 0 0 0 4px white;
+}
+
+/* Transfer instructions */
+.transferBox {
+  background: var(--color-sand);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  margin-top: 0.75rem;
+  font-size: var(--font-size-sm);
+  line-height: 1.8;
+}
+
+.transferBox strong {
+  display: block;
+  margin-bottom: 0.375rem;
+  color: var(--color-navy);
+}
+
+/* Cancellation policy */
+.cancellationBox {
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.cancellationBox strong {
+  display: block;
+  color: var(--color-text);
+  margin-bottom: 0.375rem;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  align-items: center;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  padding: 0.5rem 0;
+  transition: color 0.2s;
+}
+
+.backBtn:hover {
+  color: var(--color-navy);
+}
+
+@media (max-width: 560px) {
+  .step {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .dateGrid {
+    grid-template-columns: 1fr;
+  }
+}

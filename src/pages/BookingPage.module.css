@@ -1,0 +1,147 @@
+.pageWrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 360px;
+  flex-shrink: 0;
+  background: var(--color-navy);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebarInner {
+  padding: 2rem 1.75rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  overflow-y: auto;
+}
+
+.sidebarBrand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.sidebarImage {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  position: relative;
+  margin-top: auto;
+}
+
+.sidebarImage img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.sidebarImageOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1.25rem;
+  background: linear-gradient(to top, rgba(10,25,60,0.9), transparent);
+}
+
+.trustBadges {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.trustBadges span {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  background: var(--color-off-white);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.mainInner {
+  max-width: 640px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  flex: 1;
+}
+
+/* Mobile progress */
+.mobileProgress {
+  display: none;
+  margin-bottom: 1.5rem;
+}
+
+.mobileStep {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.mobileProgressBar {
+  height: 4px;
+  background: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.mobileProgressFill {
+  height: 100%;
+  background: var(--color-ocean);
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
+
+@media (max-width: 900px) {
+  .pageWrapper {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: static;
+  }
+
+  .sidebarInner {
+    padding: 1.5rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .sidebarImage {
+    display: none;
+  }
+
+  .mobileProgress {
+    display: block;
+  }
+
+  .mainInner {
+    padding: 2rem 1.25rem;
+  }
+}

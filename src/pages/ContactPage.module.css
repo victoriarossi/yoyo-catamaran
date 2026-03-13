@@ -1,0 +1,131 @@
+.pageWrapper {
+  background: var(--color-off-white);
+  min-height: 100vh;
+  padding-bottom: var(--space-5xl);
+}
+ 
+.hero {
+  text-align: center;
+  padding: calc(72px + var(--space-3xl)) 0 var(--space-3xl);
+}
+ 
+.hero h1 {
+  font-size: var(--font-size-4xl);
+  font-weight: 800;
+  color: var(--color-navy);
+  margin-bottom: 0.75rem;
+}
+ 
+.hero p {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+}
+ 
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+ 
+/* Info */
+.infoCard,
+.formCard {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-md);
+}
+ 
+.infoCard h3,
+.formCard h3 {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--color-navy);
+  margin-bottom: 1.5rem;
+}
+ 
+.whatsappBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #25d366;
+  color: white;
+  padding: 0.875rem 1.5rem;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 1.75rem;
+  transition: background 0.2s, transform 0.2s;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+}
+ 
+.whatsappBtn:hover {
+  background: #20b858;
+  transform: translateY(-1px);
+}
+ 
+.contactDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  margin-bottom: 1.75rem;
+}
+ 
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+ 
+.contactItem svg {
+  flex-shrink: 0;
+  color: var(--color-ocean);
+}
+ 
+.contactItem a {
+  color: var(--color-ocean);
+  text-decoration: none;
+}
+ 
+.contactItem a:hover {
+  text-decoration: underline;
+}
+ 
+.mapWrap {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+ 
+/* Success */
+.successMsg {
+  text-align: center;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+ 
+.successMsg p {
+  font-size: var(--font-size-lg);
+  color: var(--color-text);
+  font-weight: 500;
+}
+ 
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+ 
+@media (max-width: 480px) {
+  .infoCard,
+  .formCard {
+    padding: 1.75rem 1.5rem;
+  }
+}

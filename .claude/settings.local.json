@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(export NVS_HOME=\"$HOME/.nvs\")",
+      "Bash(source \"$NVS_HOME/nvs.sh\")",
+      "Bash(nvs use:*)",
+      "Bash(~/.nvs/node/18.3.0/x64/bin/node --version)",
+      "Bash(~/.nvs/node/18.3.0/arm64/bin/node --version)",
+      "Bash(~/.nvs/node/18.3.0/arm64/bin/npm --version)",
+      "Bash(PATH=\"$HOME/.nvs/node/18.3.0/arm64/bin:$PATH\" npm create vite@latest . -- --template react)",
+      "Bash(/Users/victoriarossi/.nvs/node/18.3.0/arm64/bin/npm create:*)",
+      "Bash(/Users/victoriarossi/.nvs/node/18.3.0/arm64/bin/npx create-vite@4.5.0 . --template react)",
+      "Bash(/Users/victoriarossi/.nvs/node/18.3.0/arm64/bin/npx create-vite@5.5.5 . --template react)",
+      "Bash(/Users/victoriarossi/.nvs/node/18.3.0/arm64/bin/npm install:*)",
+      "Bash(/Users/victoriarossi/.nvs/node/18.3.0/arm64/bin/npm run:*)",
+      "Read(//Users/victoriarossi/.nvs/node/**)",
+      "Bash(~/.nvs/node/18.3.0/arm64/bin/node -e \"console.log\\(require\\(''crypto''\\).getRandomValues\\)\")",
+      "Bash(/Users/victoriarossi/.nvs/node/18.3.0/arm64/bin/node -e \"console.log\\(globalThis.crypto?.getRandomValues\\)\")",
+      "Bash(NODE_OPTIONS=\"--experimental-global-webcrypto\" /Users/victoriarossi/.nvs/node/18.3.0/arm64/bin/npm run build)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
